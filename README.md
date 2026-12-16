@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-pi-rust-1b6wdzn0ix.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00ffa3?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://moizmytix.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00ffa3?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/abdul-moiz-615781365/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:abdulmoiz56898@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -68,7 +68,7 @@
 | 💬 [Ringo](https://github.com/sannan47/Ringo) | Real-time chat app — servers, channels, DMs & voice | Next.js · Node.js · WebSockets · WebRTC |
 | 🏢 [Property Dealer CRM](https://github.com/Myt1x54/WebAssignment3) | Full CRM — lead scoring, RBAC & analytics | Next.js 14 · MongoDB · JWT |
 
-> 🌐 See all my work on my **[portfolio site](https://portfolio-pi-rust-1b6wdzn0ix.vercel.app)**.
+> 🌐 See all my work on my **[portfolio site](https://moizmytix.vercel.app)**.
 
 ### 📊 GitHub Stats
 
